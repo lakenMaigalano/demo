@@ -1,0 +1,14 @@
+.table{
+    margin-top: 5rem;
+    width: 50%;
+    justify-self: center;
+}
+
+button{
+    display: flex;
+    justify-self: center;
+}
+
+a{
+    text-decoration: none;
+}

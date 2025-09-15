@@ -1,0 +1,16 @@
+body{
+    margin-top: 15rem;
+}
+
+h3,h5{
+    text-align: center;
+}
+
+button{
+    display: flex;
+    justify-self: center;
+}
+
+a{
+    text-decoration: none;
+}
